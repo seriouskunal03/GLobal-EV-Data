@@ -1,0 +1,22 @@
+
+Python: 
+
+1)Developed a custom user-defined function to impute missing values using group-level median and mode, ensuring data consistency and accuracy.
+
+2)Designed impactful visualizations of the Top 10 Brands by models and sales using the Seaborn library, highlighting market leaders and trends.
+
+3)Engineered features with Pandas by transforming continuous variables into meaningful categorical segments, enabling deeper business insights.
+
+Power BI:
+
+1)Built an interactive dashboard segmented into four strategic categories:
+
+a)Safety Rating
+
+b)Warranty
+
+c)Price Segment
+
+d)Charging Speed
+
+Delivered dynamic KPI tracking to uncover how multiple factors influence sales performance, empowering data-driven decision-making.
