@@ -20,3 +20,6 @@ GLobal-EV-Data
 9)Used Excel pivot charts as a support tool for quick validation and basic utility tool.
 
 10)Loaded the modified/treated data into Power Bi for visualization.
+
+11) Built 2 models one using Liner Regression and 2nd using Random Ofrest to predict the price.
+Conclusion: the data points are not adequate enough to gauge the desired results.
